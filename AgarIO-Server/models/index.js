@@ -1,15 +1,15 @@
 const mongoose = require('mongoose');
 require('dotenv').config();
 
-const {MONGO_ID, MONGO_PASSWORD, NODE_ENV} = process.env;
-const MONGO_URL = `mongodb+srv://adminis:123890qweiop@cluster0.ybsprdy.mongodb.net/test`;
+// 접속 정보는 .env 파일에서 읽는다 (.env.example 참고)
+const {MONGO_URL} = process.env;
 const connect = ()=>{
     mongoose.connect(
         MONGO_URL
         , {dbName : 'Agario-Test', }
         , (error)=>{
             if(error){
-                console.log(MONGO_URL+'몽고디비 연결 에러', error);
+                console.log('몽고디비 연결 에러', error);
             } else {
                 console.log('몽고디비 연결 성공');
             }

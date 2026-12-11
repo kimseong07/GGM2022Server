@@ -1,0 +1,50 @@
+# ===== Unity =====
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.csproj
+!AgarIO-Server/**
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# ===== .NET =====
+[Bb]in/
+[Dd]ebug/
+[Rr]elease/
+.vs/
+*.cache
+
+# ===== Node =====
+node_modules/
+npm-debug.log*
+
+# ===== Secrets =====
+.env
+.env.*
+!.env.example
+secret.js
+
+# ===== OS / IDE =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
